@@ -1,0 +1,257 @@
+Universe,Channel,Fixture #,Alignment,Fixture,Location
+1,1,,0,Patch Version,Global
+1,2,,1,Misc,
+1,3,,2,Misc,
+1,4,,3,Misc,Force
+1,5,,4,Misc,Truss Speed Override
+1,6,,5,Misc,Truss Position
+1,7,1,0,Mobile Truss,Truss 1
+1,21,2,2,Mobile Truss,Truss 2
+1,35,3,4,Mobile Truss,Truss 3
+1,49,4,0,Mobile Truss,Truss 4
+1,63,5,2,Mobile Truss,Truss 5
+1,77,6,4,Mobile Truss,Truss 6
+1,91,7,0,Mobile Truss,Truss 7
+1,105,8,2,Mobile Truss,Truss 8
+1,119,9,4,Mobile Truss,Truss 9
+1,133,10,0,Mobile Truss,Truss 10
+1,147,11,2,Mobile Truss,Truss 11
+1,161,12,4,Mobile Truss,Truss 12
+1,175,1,0,Gobo Spot,Truss 1
+1,188,1,1,Gobo Spot,Truss 1
+1,201,1,2,Gobo Spot,Truss 1
+1,214,1,3,Gobo Spot,Truss 1
+1,227,2,4,Gobo Spot,Truss 2
+1,240,2,5,Gobo Spot,Truss 2
+1,253,2,0,Gobo Spot,Truss 2
+1,266,2,1,Gobo Spot,Truss 2
+1,279,3,2,Gobo Spot,Truss 3
+1,292,3,3,Gobo Spot,Truss 3
+1,305,3,4,Gobo Spot,Truss 3
+1,318,3,5,Gobo Spot,Truss 3
+1,331,4,0,Gobo Spot,Truss 4
+1,344,4,1,Gobo Spot,Truss 4
+1,357,4,2,Gobo Spot,Truss 4
+1,370,4,3,Gobo Spot,Truss 4
+1,383,5,4,Gobo Spot,Truss 5
+1,396,5,5,Gobo Spot,Truss 5
+1,409,5,0,Gobo Spot,Truss 5
+1,422,5,1,Gobo Spot,Truss 5
+1,435,6,2,Gobo Spot,Truss 6
+1,448,6,3,Gobo Spot,Truss 6
+1,461,6,4,Gobo Spot,Truss 6
+1,474,6,5,Gobo Spot,Truss 6
+1,487,7,0,Gobo Spot,Truss 7
+1,500,7,1,Gobo Spot,Truss 7
+,513,,,,
+,,,,,
+2,1,7,2,Gobo Spot,Truss 7
+2,14,7,3,Gobo Spot,Truss 7
+2,27,8,4,Gobo Spot,Truss 8
+2,40,8,5,Gobo Spot,Truss 8
+2,53,8,0,Gobo Spot,Truss 8
+2,66,8,1,Gobo Spot,Truss 8
+2,79,9,2,Gobo Spot,Truss 9
+2,92,9,3,Gobo Spot,Truss 9
+2,105,9,4,Gobo Spot,Truss 9
+2,118,9,5,Gobo Spot,Truss 9
+2,131,10,0,Gobo Spot,Truss 10
+2,144,10,1,Gobo Spot,Truss 10
+2,157,10,2,Gobo Spot,Truss 10
+2,170,10,3,Gobo Spot,Truss 10
+2,183,11,4,Gobo Spot,Truss 11
+2,196,11,5,Gobo Spot,Truss 11
+2,209,11,0,Gobo Spot,Truss 11
+2,222,11,1,Gobo Spot,Truss 11
+2,235,12,2,Gobo Spot,Truss 12
+2,248,12,3,Gobo Spot,Truss 12
+2,261,12,4,Gobo Spot,Truss 12
+2,274,12,5,Gobo Spot,Truss 12
+2,287,1,0,Strobe Tube,Truss 1
+2,308,2,3,Strobe Tube,Truss 2
+2,329,3,0,Strobe Tube,Truss 3
+2,350,4,3,Strobe Tube,Truss 4
+2,371,5,0,Strobe Tube,Truss 5
+2,392,6,3,Strobe Tube,Truss 6
+2,413,7,0,Strobe Tube,Truss 7
+2,434,8,3,Strobe Tube,Truss 8
+2,455,9,0,Strobe Tube,Truss 9
+2,476,10,3,Strobe Tube,Truss 10
+2,497,1,0,Truss FX/Sparks,Truss 1
+2,499,2,2,Truss FX/Sparks,Truss 2
+2,501,3,4,Truss FX/Sparks,Truss 3
+2,503,4,0,Truss FX/Sparks,Truss 4
+2,505,5,2,Truss FX/Sparks,Truss 5
+2,507,6,4,Truss FX/Sparks,Truss 6
+2,509,7,0,Truss FX/Sparks,Truss 7
+2,511,8,2,Truss FX/Sparks,Truss 8
+,513,,,,
+,,,,,
+3,1,11,4,Strobe Tube,Truss 11
+3,22,12,1,Strobe Tube,Truss 12
+3,43,3 channel gap,,Empty,Gap
+3,46,9,1,Truss FX/Sparks,Truss 9
+3,48,10,3,Truss FX/Sparks,Truss 10
+3,50,11,5,Truss FX/Sparks,Truss 11
+3,52,12,1,Truss FX/Sparks,Truss 12
+3,54,1,3,Mobile Light,Search Light 1
+3,60,2,3,Mobile Light,Search Light 2
+3,66,3,3,Mobile Light,Search Light 3
+3,72,4,3,Mobile Light,Search Light 4
+3,78,5,3,Mobile Light,Search Light 5
+3,84,6,3,Mobile Light,Search Light 6
+3,90,7,3,Mobile Light,Search Light 7
+3,96,8,3,Mobile Light,Search Light 8
+3,102,1,3,Gobo Spot,Search Light 1
+3,115,2,4,Gobo Spot,Search Light 2
+3,128,3,5,Gobo Spot,Search Light 3
+3,141,4,0,Gobo Spot,Search Light 4
+3,154,5,1,Gobo Spot,Search Light 5
+3,167,6,2,Gobo Spot,Search Light 6
+3,180,7,3,Gobo Spot,Search Light 7
+3,193,8,4,Gobo Spot,Search Light 8
+3,206,,5,Misc,Search Light
+3,207,1,0,Gobo Spot,DJ Truss
+3,220,2,1,Gobo Spot,DJ Truss
+3,233,3,2,Gobo Spot,DJ Truss
+3,246,4,3,Gobo Spot,DJ Truss
+3,259,5,4,Gobo Spot,DJ Truss
+3,272,6,5,Gobo Spot,DJ Truss
+3,285,7,0,Gobo Spot,DJ Truss
+3,298,8,1,Gobo Spot,DJ Truss
+3,311,1,2,Cob Blinder,DJ Truss
+3,314,2,5,Cob Blinder,DJ Truss
+3,317,3,2,Cob Blinder,DJ Truss
+3,320,4,5,Cob Blinder,DJ Truss
+3,323,,2,Misc,DJ Truss Position
+3,324,3 channel gap [future use],,Empty,Gap
+3,327,1,0,Tilt Bar,Rim Light 1
+3,333,2,0,Tilt Bar,Rim Light 2
+3,339,3,0,Tilt Bar,Rim Light 3
+3,345,4,0,Tilt Bar,Rim Light 4
+3,351,5,0,Tilt Bar,Rim Light 5
+3,357,6,0,Tilt Bar,Rim Light 6
+3,363,7,0,Tilt Bar,Rim Light 7
+3,369,8,0,Tilt Bar,Rim Light 8
+3,375,9,0,Tilt Bar,Rim Light 9
+3,381,10,0,Tilt Bar,Rim Light 10
+3,387,11,0,Tilt Bar,Rim Light 11
+3,393,12,0,Tilt Bar,Rim Light 12
+3,399,13,0,Tilt Bar,Rim Light 13
+3,405,14,0,Tilt Bar,Rim Light 14
+3,411,15,0,Tilt Bar,Rim Light 15
+3,417,16,0,Tilt Bar,Rim Light 16
+3,423,17,0,Tilt Bar,Rim Light 17
+3,429,18,0,Tilt Bar,Rim Light 18
+3,435,19,0,Tilt Bar,Rim Light 19
+3,441,20,0,Tilt Bar,Rim Light 20
+3,447,21,0,Tilt Bar,Rim Light 21
+3,453,22,0,Tilt Bar,Rim Light 22
+3,459,23,0,Tilt Bar,Rim Light 23
+3,465,24,0,Tilt Bar,Rim Light 24
+3,471,25,0,Tilt Bar,Rim Light 25
+3,477,26,0,Tilt Bar,Rim Light 26
+3,483,27,0,Tilt Bar,Rim Light 27
+3,489,28,0,Tilt Bar,Rim Light 28
+3,495,29,0,Tilt Bar,Rim Light 29
+3,501,30,0,Tilt Bar,Rim Light 30
+3,507,31,0,Tilt Bar,Rim Light 31
+,513,,,,
+,,,,,
+4,1,32,0,Tilt Bar,Rim Light 32
+4,7,33,0,Tilt Bar,Rim Light 33
+4,13,34,0,Tilt Bar,Rim Light 34
+4,19,35,0,Tilt Bar,Rim Light 35
+4,25,36,0,Tilt Bar,Rim Light 36
+4,31,37,0,Tilt Bar,Rim Light 37
+4,37,38,0,Tilt Bar,Rim Light 38
+4,43,39,0,Tilt Bar,Rim Light 39
+4,49,40,0,Tilt Bar,Rim Light 40
+4,55,41,0,Tilt Bar,Rim Light 41
+4,61,42,0,Tilt Bar,Rim Light 42
+4,67,4 channel gap [for editing],,Empty,Gap
+4,71,1,4,2D Laser,Truss 1
+4,97,1,0,2D Laser,Truss 1
+4,123,1,2,2D Laser,Truss 1
+4,149,2,4,2D Laser,Truss 2
+4,175,2,0,2D Laser,Truss 2
+4,201,2,2,2D Laser,Truss 2
+4,227,3,4,2D Laser,Truss 3
+4,253,3,0,2D Laser,Truss 3
+4,279,3,2,2D Laser,Truss 3
+4,305,4,4,2D Laser,Truss 4
+4,331,4,0,2D Laser,Truss 4
+4,357,4,2,2D Laser,Truss 4
+4,383,5,4,2D Laser,Truss 5
+4,409,5,0,2D Laser,Truss 5
+4,435,5,2,2D Laser,Truss 5
+4,461,6,4,2D Laser,Truss 6
+4,487,6,0,2D Laser,Truss 6
+,513,,,,
+,,,,,
+5,1,6,2,2D Laser,Truss 6
+5,27,7,4,2D Laser,Truss 7
+5,53,7,0,2D Laser,Truss 7
+5,79,7,2,2D Laser,Truss 7
+5,105,8,4,2D Laser,Truss 8
+5,131,8,0,2D Laser,Truss 8
+5,157,8,2,2D Laser,Truss 8
+5,183,9,4,2D Laser,Truss 9
+5,209,9,0,2D Laser,Truss 9
+5,235,9,2,2D Laser,Truss 9
+5,261,10,4,2D Laser,Truss 10
+5,287,10,0,2D Laser,Truss 10
+5,313,10,2,2D Laser,Truss 10
+5,339,11,4,2D Laser,Truss 11
+5,365,11,0,2D Laser,Truss 11
+5,391,11,2,2D Laser,Truss 11
+5,417,12,4,2D Laser,Truss 12
+5,443,12,0,2D Laser,Truss 12
+5,469,12,2,2D Laser,Truss 12
+5,495,2 channel gap,4,Empty,Gap
+5,497,1,0,Drakes Breath,Rim Pyro Box 1
+5,500,2,3,Drakes Breath,Rim Pyro Box 2
+5,503,3,0,Drakes Breath,Rim Pyro Box 3
+5,506,4,3,Drakes Breath,Rim Pyro Box 4
+5,509,5,0,Drakes Breath,Rim Pyro Box 5
+,512,,,,
+,,,,,
+6,1,6,4,Drakes Breath,Rim Pyro Box 6
+6,4,7,1,Drakes Breath,Rim Pyro Box 7
+6,7,8,4,Drakes Breath,Rim Pyro Box 8
+6,10,9,1,Drakes Breath,Rim Pyro Box 9
+6,13,10,4,Drakes Breath,Rim Pyro Box 10
+6,16,11,1,Drakes Breath,Rim Pyro Box 11
+6,19,12,4,Drakes Breath,Rim Pyro Box 12
+6,22,13,1,Drakes Breath,Rim Pyro Box 13
+6,25,14,4,Drakes Breath,Rim Pyro Box 14
+6,28,15,1,Drakes Breath,Rim Pyro Box 15
+6,31,16,4,Drakes Breath,Rim Pyro Box 16
+6,34,4 channel gap,1,Empty,Gap
+6,38,,5,FX Drone,FX Volume Mute
+6,39,,0,FX Drone,Enable
+6,41,1,2,FX Drone,Fireworks Drone 1
+6,51,2,0,FX Drone,Fireworks Drone 2
+6,61,3,4,FX Drone,Fireworks Drone 3
+6,71,4,2,FX Drone,Fireworks Drone 4
+6,81,5,0,FX Drone,Fireworks Drone 5
+6,91,6,4,FX Drone,Fireworks Drone 6
+6,101,7,2,FX Drone,Fireworks Drone 7
+6,111,8,0,FX Drone,Fireworks Drone 8
+6,121,9,4,FX Drone,Fireworks Drone 9
+6,131,10,2,FX Drone,Fireworks Drone 10
+6,141,11,0,FX Drone,Fireworks Drone 11
+6,151,12,4,FX Drone,Fireworks Drone 12
+6,161,13,2,FX Drone,Fireworks Drone 13
+6,171,14,0,FX Drone,Fireworks Drone 14
+6,181,15,4,FX Drone,Fireworks Drone 15
+6,191,16,2,FX Drone,Fireworks Drone 16
+6,201,1,0,Skybox,Skybox
+6,225,1,0,Particle FX,DMX Particle System
+6,243,1,0,Misc VJ,Misc
+6,261,1,0,DJ Platform,DJ PLatform
+6,267,1,0,Skybox EX,Skybox EX
+6,273,1,0,Main Screens,Main Screens
+,284,7 channel gap,5,,
+6,291,1,0,Clouds,Clouds
+6,309,1,0,TD Control,TD Control
