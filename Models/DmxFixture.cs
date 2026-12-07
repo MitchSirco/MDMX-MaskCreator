@@ -1,4 +1,5 @@
-﻿using System.Collections;
+﻿using System;
+using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -29,12 +30,15 @@ public class DmxFixture
         DmxFixture current = null;
         while (csv.Read())
         {
+            // needed
             var status = csv.GetField("Status");
             var name = csv.GetField("Channel Name");
             var channel = csv.GetField("Channel");
-            var type = csv.GetField("Type");
-            var notes = csv.GetField("Notes");
-            var special = csv.GetField("Special");
+
+            // optional
+            csv.TryGetField("Type", out string type);
+            csv.TryGetField("Notes", out string notes);
+            csv.TryGetField("Special", out string special);
             
             // skip empty seps
             if (string.IsNullOrWhiteSpace(status) && string.IsNullOrWhiteSpace(name))
@@ -74,9 +78,9 @@ public class DmxFixture
 public class DmxChannel
 {
     public string Status { get; set; }      
-    public string Special { get; set; }     
     public string ChannelName { get; set; }
     public int Channel { get; set; }        
-    public string Type { get; set; }       
-    public string Notes { get; set; }
+    public string? Special { get; set; }     
+    public string? Type { get; set; }       
+    public string? Notes { get; set; }
 }
